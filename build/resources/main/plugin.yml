@@ -1,0 +1,20 @@
+name: SendMoney
+version: 1.0.0
+main: net.tsubu.sendMoney.SendMoneyPlugin
+api-version: 1.21
+author: Tsubu
+description: A plugin to send money to online players through GUI
+
+commands:
+  sendmoney:
+    description: Open the send money GUI
+    usage: /sendmoney
+    aliases: sm
+
+permissions:
+  sendmoney.use:
+    description: Allows use of the sendmoney command
+    default: true
+  sendmoney.admin:
+    description: Administrative permissions for SendMoney
+    default: op
